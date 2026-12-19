@@ -1,20 +1,20 @@
 # ShiftEqua for Windows
 
-ShiftEqua is the new name for ShiftCare. Current published release: **ShiftEqua 0.22.1** (`v0.22.1`), 2026-12-10, a manual preview build.
+ShiftEqua is the new name for ShiftCare. Current published release: **ShiftEqua 0.22.2** (`v0.22.2`), 2026-12-19, a manual preview build.
 
-- [Download the Windows installer](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/download/v0.22.1/ShiftEqua_Setup_0.22.1.exe)
-- [Release notes and SHA-256](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/tag/v0.22.1)
-- [Demo release](https://github.com/LittleDespairs/ShiftEqua-Demo-Beta/releases/tag/v0.22.1)
+- [Download the Windows installer](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/download/v0.22.2/ShiftEqua_Setup_0.22.2.exe)
+- [Release notes and SHA-256](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/tag/v0.22.2)
+- [Demo release](https://github.com/LittleDespairs/ShiftEqua-Demo-Beta/releases/tag/v0.22.2)
 - [Normal and Demo downloads](https://download.shiftcare.co.il/)
 - [Employee portal](https://portal.shiftcare.co.il/login)
 
-These existing addresses remain in use while the new domain's DNS delegation and certificates are prepared. The planned final addresses are `https://download.shiftequa.co.il/` and `https://portal.shiftequa.co.il/login`; they are not activated by this page change.
+On first launch, select **Add organization** to set up a local organization on this computer without an invitation. For cloud access, sign in with your invited account.
 
 The download page detects published installers from GitHub Releases. It accepts both `ShiftEqua_Setup_*` / `ShiftEqua_Demo_Setup_*` and the historical `ShiftCare_*` filenames, preferring the ShiftEqua filename when both represent the same version. The standard API uses `LittleDespairs/ShiftEqua-Releases`, with `LittleDespairs/Schedule_app_releases` as a transition fallback. The Demo API uses `LittleDespairs/ShiftEqua-Demo-Beta`, with `LittleDespairs/ShiftCare-Demo-Beta` as a fallback. The repositories have been renamed; switching the Pages custom domain remains a separate deployment step.
 
 This repository distributes Windows installers and release metadata. Current application source code is maintained in a private repository and is not included in this release snapshot. Historical commits and releases are preserved.
 
-The 0.22.1 installers are **not Authenticode-signed** and are installed manually. Back up your local database and close the application before updating. The `ShiftCare_*` files attached to the 0.22.1 releases are byte-identical compatibility aliases for older update clients.
+The 0.22.2 installers are **not Authenticode-signed** and are installed manually. Back up your local database and close the application before updating. The `ShiftCare_*` files attached to the 0.22.2 releases are byte-identical compatibility aliases for older update clients.
 
 **Automatic update installation and activation of new commercial offline licenses are unavailable.** The builds do not yet contain an approved updater certificate pin or the license issuer's public key. Signature and trust checks remain enabled. Existing cloud legacy entitlements and trials remain supported; offline license checking does not confirm payment, renewal or current online revocation status.
 
