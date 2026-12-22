@@ -1,12 +1,12 @@
 # ShiftEqua for Windows
 
-ShiftEqua is the new name for ShiftCare. Current beta: **ShiftEqua 0.22.5-beta** (`v0.22.5-beta`), 2026-12-21, an unsigned preview build.
+ShiftEqua is the new name for ShiftCare. Current beta: **ShiftEqua 0.22.6-beta** (`v0.22.6-beta`), 2026-12-21, an unsigned preview build.
 
-- [Download the Windows installer](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/download/v0.22.5-beta/ShiftEqua_Setup_0.22.5-beta.exe)
-- [Release notes and SHA-256](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/tag/v0.22.5-beta)
-- [Demo release](https://github.com/LittleDespairs/ShiftEqua-Demo-Beta/releases/tag/v0.22.5-beta)
-- [Normal and Demo downloads](https://download.shiftcare.co.il/)
-- [Employee portal](https://portal.shiftcare.co.il/login)
+- [Download the Windows installer](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/download/v0.22.6-beta/ShiftEqua_Setup_0.22.6-beta.exe)
+- [Release notes and SHA-256](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/tag/v0.22.6-beta)
+- [Demo release](https://github.com/LittleDespairs/ShiftEqua-Demo-Beta/releases/tag/v0.22.6-beta)
+- [Normal and Demo downloads](https://download.shiftequa.co.il/)
+- [Employee portal](https://portal.shiftequa.co.il/login)
 
 On first launch, select **Add organization** and confirm the owner email to create the cloud organization and synchronize it with this computer. Existing local organizations can connect from the personal account page. Existing cloud users can sign in directly.
 
@@ -14,9 +14,11 @@ On first launch, select **Add organization** and confirm the owner email to crea
 
 The download page detects published installers from GitHub Releases. It accepts both `ShiftEqua_Setup_*` / `ShiftEqua_Demo_Setup_*` and the historical `ShiftCare_*` filenames, preferring the ShiftEqua filename when both represent the same version. The standard API uses `LittleDespairs/ShiftEqua-Releases`, with `LittleDespairs/Schedule_app_releases` as a transition fallback. The Demo API uses `LittleDespairs/ShiftEqua-Demo-Beta`, with `LittleDespairs/ShiftCare-Demo-Beta` as a fallback. The repositories have been renamed; switching the Pages custom domain remains a separate deployment step.
 
+Use Feedback to report a problem or request a feature. The administration inbox receives reports directly. If the cloud is unavailable, keep the app open after reconnecting the same account and organization so queued reports can be delivered.
+
 This repository distributes Windows installers and release metadata. Current application source code is maintained in a private repository and is not included in this release snapshot. Historical commits and releases are preserved.
 
-The 0.22.5-beta installers are **not Authenticode-signed**. Back up your local database before updating. For a manual update, close the application and run the downloaded installer. The `ShiftCare_*` files attached to the 0.22.5-beta releases are byte-identical compatibility aliases for older update clients.
+The 0.22.6-beta installers are **not Authenticode-signed**. Back up your local database before updating. For a manual update, close the application and run the downloaded installer. The `ShiftCare_*` files attached to the 0.22.6-beta releases are byte-identical compatibility aliases for older update clients.
 
 Clients through 0.22.3 may require one manual installation of this update. Current builds can install an unsigned update after verifying its size and SHA-256 against fresh metadata from the official GitHub release channel. Absence of a publisher certificate alone does not disable this path. If a certificate pin is configured in the client, a valid signature from that certificate is also mandatory. The update dialog reports the reason if the release cannot be verified. New commercial offline activation still requires the approved license issuer public key. Existing cloud legacy entitlements and trials remain supported.
 
