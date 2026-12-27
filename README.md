@@ -1,12 +1,14 @@
 # ShiftEqua for Windows
 
-ShiftEqua is the new name for ShiftCare. Current beta: **ShiftEqua 0.23.1-beta** (`v0.23.1-beta`), 2026-12-24, an unsigned preview build.
+ShiftEqua is the new name for ShiftCare. Current beta: **ShiftEqua 0.23.2-beta** (`v0.23.2-beta`), 2026-12-27, an unsigned preview build.
 
-- [Download the Windows installer](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/download/v0.23.1-beta/ShiftEqua_Setup_0.23.1-beta.exe)
-- [Release notes and SHA-256](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/tag/v0.23.1-beta)
-- [Demo release](https://github.com/LittleDespairs/ShiftEqua-Demo-Beta/releases/tag/v0.23.1-beta)
+- [Download the Windows installer](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/download/v0.23.2-beta/ShiftEqua_Setup_0.23.2-beta.exe)
+- [Release notes and SHA-256](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/tag/v0.23.2-beta)
+- [Demo release](https://github.com/LittleDespairs/ShiftEqua-Demo-Beta/releases/tag/v0.23.2-beta)
 - [Normal and Demo downloads](https://download.shiftequa.co.il/)
 - [Employee portal](https://portal.shiftequa.co.il/login)
+
+The generator now checks rest and evening-shift permission across week boundaries. If you assign a conflicting shift manually, the app saves it and shows a warning.
 
 Try assigning a shift on the weekly overview. You can also select a schedule cell to choose a shift or change its hours. Select **Take a tour** beside the page title to practice again.
 
@@ -20,7 +22,7 @@ Use Feedback to report a problem or request a feature. The administration inbox 
 
 This repository distributes Windows installers and release metadata. Current application source code is maintained in a private repository and is not included in this release snapshot. Historical commits and releases are preserved.
 
-The 0.23.1-beta installers are **not Authenticode-signed**. Back up your local database before updating. For a manual update, close the application and run the downloaded installer. The `ShiftCare_*` files attached to the 0.23.1-beta releases are byte-identical compatibility aliases for older update clients.
+The 0.23.2-beta installers are **not Authenticode-signed**. Back up your local database before updating. For a manual update, close the application and run the downloaded installer. The `ShiftCare_*` files attached to the 0.23.2-beta releases are byte-identical compatibility aliases for older update clients.
 
 Clients through 0.22.3 may require one manual installation of this update. Current builds can install an unsigned update after verifying its size and SHA-256 against fresh metadata from the official GitHub release channel. Absence of a publisher certificate alone does not disable this path. If a certificate pin is configured in the client, a valid signature from that certificate is also mandatory. The update dialog reports the reason if the release cannot be verified. New commercial offline activation still requires the approved license issuer public key. Existing cloud legacy entitlements and trials remain supported.
 
