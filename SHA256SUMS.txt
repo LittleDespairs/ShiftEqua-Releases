@@ -1,2 +1,2 @@
-e4dfbd5e530450674f7c9789113f8777f1cc520a3a0904e8d51ada18ec1be67f  ShiftEqua_Setup_0.23.2-beta.exe
-e4dfbd5e530450674f7c9789113f8777f1cc520a3a0904e8d51ada18ec1be67f  ShiftCare_Setup_0.23.2-beta.exe
+d7835c3daa967886c150ca7773a186f167f8f1ed9363a03c0b3f969dcbfe21ec  ShiftEqua_Setup_0.23.3-beta.exe
+d7835c3daa967886c150ca7773a186f167f8f1ed9363a03c0b3f969dcbfe21ec  ShiftCare_Setup_0.23.3-beta.exe
